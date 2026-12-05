@@ -1,0 +1,4 @@
+method,estimate,se,ci_low,ci_high,perm_p
+Difference-in-differences,-14.192,18.071,-49.612,21.227,0.483
+Synthetic control,-21.156,22.829,-65.902,23.589,0.138
+Synthetic DiD,-18.196,4.47,-26.957,-9.436,0.034

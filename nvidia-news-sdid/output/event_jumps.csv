@@ -1,0 +1,9 @@
+code,date,event,nvda_jump,nvda_return,synthetic_return,z_vs_pre,perm_p,cumulative_effect
+P0,2026-11-05,"AI-chip sell-off, no NVIDIA news",-2.591,-9.716,-7.125,-1.369,0.586,-2.131
+E1,2026-11-06,Spy report; Congress asks for briefing,1.249,2.738,1.489,0.66,0.621,-0.883
+E2,2026-11-09,Huang admits affair; board opens probe,-8.54,-4.364,4.175,-4.512,0.034,-9.422
+E3,2026-11-12,Second-affair report; Huang resigns,-4.118,-4.437,-0.319,-2.176,0.138,-18.779
+E4,2026-11-18,Q3 earnings beat (non-scandal news),-3.313,-2.937,0.376,-1.751,0.207,-22.24
+E5,2026-11-20,Reported SEC probe; AI-wide sell-off,-8.757,-15.092,-6.335,-4.627,0.034,-31.916
+E6,2026-11-23,Board reinstates Huang,20.382,27.37,6.988,10.769,0.034,-11.534
+E7,2026-12-01,Closed-door House testimony,-0.076,2.665,2.741,-0.04,1.0,-20.095

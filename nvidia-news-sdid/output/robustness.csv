@@ -1,0 +1,11 @@
+spec,donors,pre_days,post_days,estimate,se,perm_p
+"Main: all 28 donors, start 6 Nov",28,131,19,-18.196,4.47,0.034
+Start 5 Nov (sell-off day counted as treated),28,130,20,-17.836,3.827,0.034
+Start 9 Nov (admission and board probe),28,132,18,-19.178,4.676,0.034
+Drop chip competitors (6),22,131,19,-17.136,4.25,0.043
+Drop supply chain (8),20,131,19,-19.776,4.837,0.048
+Platforms and software only,14,131,19,-19.338,5.922,0.067
+Shorter pre-period (from 1 Aug),28,68,19,-17.021,4.371,0.034
+Crisis phase only (6-20 Nov),28,131,11,-18.081,3.769,0.034
+After reinstatement only (23 Nov-3 Dec),28,131,8,-18.566,6.878,0.069
+In-time placebo: fake event 1 Oct,28,105,26,-0.545,5.801,0.897
