@@ -3,7 +3,7 @@
 Treated unit : NVDA.   Donor pool : 28 large US-listed AI / semiconductor / hyperscaler stocks.
 Outcome      : 100 x log(closing price), so effects read as (log) percentage points.
 Pre-period   : 1 May 2026 - 5 Nov 2026 (the spy story broke after the 5 Nov close).
-Post-period  : 6 Nov 2026 - 3 Dec 2026 (18 trading days).
+Post-period  : 6 Nov 2026 - 3 Dec 2026 (19 trading days).
 
 Writes every number used in Chapter 3 to ../output/*.csv.
 """

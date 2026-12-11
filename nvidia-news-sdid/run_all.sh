@@ -13,3 +13,4 @@ $PY 02_validate_prop99.py    # checks sdid.py against Arkhangelsky et al. (2021)
 $PY 04_sdid_nvidia.py        # main estimates, event days, robustness  (~4 minutes)
 $PY 05_news_tone.py          # GDELT coverage and tone
 $PY 06_figures.py            # figures 2-7
+$PY 07_descriptives.py       # donor-pool descriptives (Appendix Table A1)
