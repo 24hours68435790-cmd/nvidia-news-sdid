@@ -63,6 +63,7 @@ Tables 1, 2 and 8 and Figure 1 contain no computed numbers.
 
 ## Notes
 
+* Reference environment: macOS, Python 3.11.5, numpy 1.24.3, pandas 2.0.3, matplotlib 3.7.2, statsmodels 0.14.0. On this setup a rerun reproduces every CSV in `output/` bit for bit. On other platforms (e.g. Colab) the last floating-point digits of a few unrounded values can differ; the Colab notebook checks every CSV with a tolerance of 0.001 and reports the largest difference.
 * Outcome is 100 × log(closing price), so effects are in log points (≈ percent for small values).
 * Closing prices are not adjusted for dividends; NVIDIA's $0.25 dividend (ex-date 2 Dec) is 0.17% of price.
 * Standard errors use the placebo method (Algorithm 4 in Arkhangelsky et al., 2021), cycling once
